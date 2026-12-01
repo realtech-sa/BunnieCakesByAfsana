@@ -31,7 +31,7 @@ The `signature`, `occasions` and `gallery` lists are in `menu-data.js`. Signatur
 Gallery photos use `my-cake-400.webp` and `my-cake-800.webp`, plus `my-cake-1200.webp` when the width listed in the gallery is 1200 or more.
 
 ## Opening animation and background fruit
-Both live in `js/intro.js`. Turn the opening off with `intro: false` in `js/config.js`. Fruit sizes and kinds are random on every visit.
+Both live in `js/intro.js`. Turn the opening off with `intro: false` in `js/config.js`. Fruit sizes and kinds are random on every visit. `js/intro-cake.js` is a tiny copy of the hero cake that shows inside the juice drops; if you change the hero photo, replace it or delete that file.
 
 ## Good to know
 - The customer must press Send in WhatsApp. The cart is kept until they clear it.
